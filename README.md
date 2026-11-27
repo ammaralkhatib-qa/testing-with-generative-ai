@@ -1,6 +1,6 @@
 # Testing with Generative AI
 
-[![Playwright tests](https://github.com/3mmario/testing-with-generative-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/3mmario/testing-with-generative-ai/actions/workflows/tests.yml)
+[![Playwright tests](https://github.com/ammaralkhatib-qa/testing-with-generative-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/ammaralkhatib-qa/testing-with-generative-ai/actions/workflows/tests.yml)
 
 How I use generative AI to design and automate tests **without handing over my judgement**.
 One complete, real run on the checkout of [saucedemo.com](https://www.saucedemo.com): requirements →
@@ -118,6 +118,6 @@ docs/                             lessons learned, bug report
 ## Author
 
 **Ammar Alkhatib** — QA Engineer, Amman, Jordan. ISTQB® CTFL 4.0.1, studying ISTQB CT-GenAI.
-[LinkedIn](https://www.linkedin.com/in/ammaral) · [GitHub](https://github.com/3mmario)
+[LinkedIn](https://www.linkedin.com/in/ammaral) · [GitHub](https://github.com/ammaralkhatib-qa)
 
 License: [MIT](LICENSE)
