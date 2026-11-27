@@ -1,6 +1,6 @@
-# AI-Assisted Test Design
+# Testing with Generative AI
 
-[![Playwright tests](https://github.com/3mmario/ai-assisted-test-design/actions/workflows/tests.yml/badge.svg)](https://github.com/3mmario/ai-assisted-test-design/actions/workflows/tests.yml)
+[![Playwright tests](https://github.com/3mmario/testing-with-generative-ai/actions/workflows/tests.yml/badge.svg)](https://github.com/3mmario/testing-with-generative-ai/actions/workflows/tests.yml)
 
 How I use generative AI to design and automate tests **without handing over my judgement**.
 One complete, real run on the checkout of [saucedemo.com](https://www.saucedemo.com): requirements →

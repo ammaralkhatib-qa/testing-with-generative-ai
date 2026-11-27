@@ -1,8 +1,8 @@
-﻿{
-  "name": "ai-assisted-test-design",
+{
+  "name": "testing-with-generative-ai",
   "version": "1.0.0",
   "private": true,
-  "description": "AI-assisted test design for the saucedemo.com checkout: prompts, raw AI output, human review, final suite and Playwright tests.",
+  "description": "Testing with Generative AI for the saucedemo.com checkout: prompts, raw AI output, human review, final suite and Playwright tests.",
   "author": "Ammar Alkhatib",
   "license": "MIT",
   "type": "commonjs",

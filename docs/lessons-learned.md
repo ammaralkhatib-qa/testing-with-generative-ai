@@ -1,4 +1,4 @@
-# Lessons learned — AI-assisted test design
+# Lessons learned — Testing with Generative AI
 
 Based on one real run of the workflow in this repo (27-Nov-2026). Numbers come from
 [`../review/review-log.md`](../review/review-log.md).
