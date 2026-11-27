@@ -1,0 +1,21 @@
+﻿{
+  "name": "ai-assisted-test-design",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-assisted test design for the saucedemo.com checkout: prompts, raw AI output, human review, final suite and Playwright tests.",
+  "author": "Ammar Alkhatib",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report",
+    "typecheck": "tsc",
+    "verify:site": "node review/verify-claims.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^22.20.7",
+    "typescript": "^5.6.3"
+  }
+}

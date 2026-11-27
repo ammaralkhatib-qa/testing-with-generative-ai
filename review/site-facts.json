@@ -1,0 +1,218 @@
+{
+  "checkedAt": "2026-11-27T12:40:04.039Z",
+  "base": "https://www.saucedemo.com",
+  "login": {
+    "emptyUsername": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: Username is required"
+    },
+    "emptyPassword": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: Password is required"
+    },
+    "wrongPassword": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: Username and password do not match any user in this service"
+    },
+    "unknownUser": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: Username and password do not match any user in this service"
+    },
+    "lockedOut": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: Sorry, this user has been locked out."
+    },
+    "trailingSpaceUsername": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: Username and password do not match any user in this service"
+    },
+    "upperCaseUsername": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: Username and password do not match any user in this service"
+    },
+    "errorAfterCloseX": null
+  },
+  "directAccess": {
+    "/inventory.html": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: You can only access '/inventory.html' when you are logged in."
+    },
+    "/cart.html": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: You can only access '/cart.html' when you are logged in."
+    },
+    "/checkout-step-one.html": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: You can only access '/checkout-step-one.html' when you are logged in."
+    },
+    "/checkout-step-two.html": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: You can only access '/checkout-step-two.html' when you are logged in."
+    },
+    "/checkout-complete.html": {
+      "url": "https://www.saucedemo.com/",
+      "error": "Epic sadface: You can only access '/checkout-complete.html' when you are logged in."
+    }
+  },
+  "inventory": {
+    "url": "https://www.saucedemo.com/inventory.html",
+    "title": "Products",
+    "products": [
+      {
+        "name": "Sauce Labs Backpack",
+        "price": "$29.99",
+        "button": "Add to cart"
+      },
+      {
+        "name": "Sauce Labs Bike Light",
+        "price": "$9.99",
+        "button": "Add to cart"
+      },
+      {
+        "name": "Sauce Labs Bolt T-Shirt",
+        "price": "$15.99",
+        "button": "Add to cart"
+      },
+      {
+        "name": "Sauce Labs Fleece Jacket",
+        "price": "$49.99",
+        "button": "Add to cart"
+      },
+      {
+        "name": "Sauce Labs Onesie",
+        "price": "$7.99",
+        "button": "Add to cart"
+      },
+      {
+        "name": "Test.allTheThings() T-Shirt (Red)",
+        "price": "$15.99",
+        "button": "Add to cart"
+      }
+    ]
+  },
+  "cart": {
+    "badgeAfterTwoAdds": "2",
+    "badgeAfterRemove": "1",
+    "badgeVisibleAtZero": false
+  },
+  "logout": {
+    "url": "https://www.saucedemo.com/",
+    "directAccessAfterLogout": "Epic sadface: You can only access '/inventory.html' when you are logged in.",
+    "badgeAfterReLogin": "1"
+  },
+  "stepOne": {
+    "url": "https://www.saucedemo.com/checkout-step-one.html",
+    "visibleInputs": [
+      "firstName",
+      "lastName",
+      "postalCode"
+    ],
+    "placeholders": [
+      "First Name",
+      "Last Name",
+      "Zip/Postal Code"
+    ],
+    "validation": {
+      "allEmpty": {
+        "url": "https://www.saucedemo.com/checkout-step-one.html",
+        "error": "Error: First Name is required"
+      },
+      "emptyFirst": {
+        "url": "https://www.saucedemo.com/checkout-step-one.html",
+        "error": "Error: First Name is required"
+      },
+      "emptyLast": {
+        "url": "https://www.saucedemo.com/checkout-step-one.html",
+        "error": "Error: Last Name is required"
+      },
+      "emptyPostal": {
+        "url": "https://www.saucedemo.com/checkout-step-one.html",
+        "error": "Error: Postal Code is required"
+      },
+      "onlyFirst": {
+        "url": "https://www.saucedemo.com/checkout-step-one.html",
+        "error": "Error: Last Name is required"
+      },
+      "whitespaceOnly": {
+        "url": "https://www.saucedemo.com/checkout-step-two.html",
+        "error": null
+      }
+    },
+    "cancel": {
+      "url": "https://www.saucedemo.com/cart.html",
+      "cartItems": 1
+    },
+    "symbolPostalCode": {
+      "url": "https://www.saucedemo.com/checkout-step-two.html"
+    }
+  },
+  "overview": {
+    "oneItem999": {
+      "itemTotal": "Item total: $9.99",
+      "tax": "Tax: $0.80",
+      "total": "Total: $10.79"
+    },
+    "paymentInfo": "SauceCard #31337",
+    "shippingInfo": "Free Pony Express Delivery!",
+    "inputsOnPage": 0,
+    "cancel": {
+      "url": "https://www.saucedemo.com/inventory.html",
+      "badge": "1"
+    },
+    "backpackPlusBikeLight": {
+      "itemTotal": "Item total: $39.98",
+      "tax": "Tax: $3.20",
+      "total": "Total: $43.18"
+    }
+  },
+  "complete": {
+    "url": "https://www.saucedemo.com/checkout-complete.html",
+    "title": "Checkout: Complete!",
+    "header": "Thank you for your order!",
+    "text": "Your order has been dispatched, and will arrive just as fast as the pony can get there!",
+    "hasImage": false,
+    "badgeVisible": false,
+    "browserBack": {
+      "url": "https://www.saucedemo.com/checkout-step-two.html",
+      "badgeVisible": false
+    },
+    "backHomeUrl": "https://www.saucedemo.com/inventory.html"
+  },
+  "emptyCart": {
+    "stepOneUrl": "https://www.saucedemo.com/checkout-step-one.html",
+    "totals": {
+      "itemTotal": "Item total: $0",
+      "tax": "Tax: $0.00",
+      "total": "Total: $0.00"
+    },
+    "afterFinishUrl": "https://www.saucedemo.com/checkout-complete.html"
+  },
+  "problem_user": {
+    "badgeAfterTwoAdds": "2",
+    "badgeAfterRemovingBackpack": "2",
+    "valuesAfterTyping": {
+      "firstName": "t",
+      "lastName": "",
+      "postalCode": "00000"
+    },
+    "afterContinue": {
+      "url": "https://www.saucedemo.com/checkout-step-one.html",
+      "error": "Error: Last Name is required"
+    }
+  },
+  "error_user": {
+    "badgeAfterTwoAdds": "2",
+    "badgeAfterRemovingBackpack": "2",
+    "valuesAfterTyping": {
+      "firstName": "Testfirst",
+      "lastName": "",
+      "postalCode": "00000"
+    },
+    "afterContinue": {
+      "url": "https://www.saucedemo.com/checkout-step-two.html",
+      "error": null
+    },
+    "afterFinishUrl": "https://www.saucedemo.com/checkout-step-two.html"
+  },
+  "performanceGlitchLoginMs": 5973
+}
